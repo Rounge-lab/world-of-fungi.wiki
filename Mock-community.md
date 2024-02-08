@@ -1,4 +1,4 @@
-This mock community consists of 50 fungal genomes. The FASTA files for the genomes were downloaded from [NCBI](https://www.ncbi.nlm.nih.gov/genome/ ) on 07th February 2023.
+This mock community consists of 50 fungal genomes (1.3 GB). The FASTA (.fna) files for the genomes were downloaded from [NCBI](https://www.ncbi.nlm.nih.gov/genome/ ) on 07th February 2023.
 
 The mock community consists of the following genomes with their corresponding RefSeq ID:
 1. Candida albicans SC5314 - GCF_000182965.3
