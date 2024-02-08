@@ -1,0 +1,1 @@
+This mock community consists of 50 fungal genomes. The FASTA files for the genomes were downloaded from [NCBI](https://www.ncbi.nlm.nih.gov/genome/ ) on 07th February 2023.
