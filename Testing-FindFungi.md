@@ -1,1 +1,1 @@
--
+We tested the bioinformatic tool [FindFungi](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5812651/) for its ability to taxonomically classify simulated fungal reads.
