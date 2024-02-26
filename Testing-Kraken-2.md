@@ -1,8 +1,9 @@
 # The process of mapping raw reads from the simulated dataset using Kraken 2
 
-## Curating custom databases
+
 The standard Kraken 2 database does not include fungal genomes. So we curated two custom databases: PlusPF and KrakenFungi.
 
+## PlusPF
 PlusPF was downloaded from https://benlangmead.github.io/aws-indexes/k2 and the contents of the downloaded file were extracted with the command
 
 `$ tar -xvzf filename.tar.gz -C ~/directory`
@@ -24,7 +25,7 @@ Finally we built the database with the command
 No custom k-mer length (k) or minimizer length (l) were specified. The default values of k and l are 35 and 31, respectively. 
 
 
-## Custom50
+## Curating Custom50
 A custom database, Custom50, was also curated to act as a positive control. This database contained all of the fifty genomes from the mock community. The database was curated in a similar manner as described above.
 
 ## Mapping the raw reads
