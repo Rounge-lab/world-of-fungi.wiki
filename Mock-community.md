@@ -1,5 +1,5 @@
+## Contents of the mock community
 
-***
 This mock community consists of 50 fungal genomes (1.3 GB). The FASTA (.fna) files for the genomes were downloaded from [NCBI](https://www.ncbi.nlm.nih.gov/genome/ ) on 07th February 2023.
 
 
@@ -56,6 +56,19 @@ Trichosporon asahii | GCF_000293215.1 | 24.54
 Verticillium alfalfae | GCF_000150825.1 | 32.86
 Westerdykella ornata | GCF_010094085.1 | 26.98
 
-</div></b><!--EndFragment-->
-</body>
-</html>
+
+## Generating the mock community
+
+An Illumina (HiSeq 2500) simulated dataset was generated from the mock community using ART (10.1093/bioinformatics/btr708) version ART-MountRainier-2016-06-05. 
+
+##Download FASTA files for the genomes from https://www.ncbi.nlm.nih.gov/genome/
+
+## Use gunzip to decompress the file
+$ gzip file.fna.gz
+
+##Concatenate the FASTA files using the python script prepare_fasta.py
+
+##Generate simulated dataset using the concatenated FASTA file with the specs (HiSeq 2500 (125bp, 150bp), 150 bp, paired-end, mean frag size 500, std.dev 50, #of reads 1 000 000, paired-end) 
+## An explanation of the [options] : -ss <sequencing system> -i <seq_ref_file> -l <read_length> -p <paired> -m <mean_fragment_size> -s <std_dev> -c <num_reads_per_sequences> -o <output_file_prefix> 
+$ ./art_illumina -ss HS25 -i ./mock_fungal.fna -l 150 -p -m 500 -s 50 -c 1000000 -o mock_fungal_paired
+
