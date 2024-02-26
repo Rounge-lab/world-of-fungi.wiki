@@ -7,6 +7,6 @@ FindFungi (version 0.23.3) | Fungal Genome BLAST Database: 7.5 GB Fungal Genome 
 FunOMIC | FunOMIC-T: (January 2022)FunOMIC-P: (January 2022)BacterialDB: | bowtie2 (Tested with version 2.4.4) Samtools (Tested with version 1.13) FLASH2 (Tested with version 2.2.0)DIAMOND (Tested with version 2.0.15) R – KEGGREST package (Tested with version 4.1.0) |  
 HumanMycobiomeScan | 26.3 GB (January 2023) | bowtie2 (Tested with version 2.4.2) Samtools (Tested with version 1.11) R (Tested with version 4.0.3) BLAST+ (Tested with 2.11.0) |  
 Kraken 2 | PlusPF: 74 GB (October 2023)KrakenFungi: (February 2023)Custom50: (February 2023) | here we need to provide prerequisites i think | conda packageDoes not have fungal genomes in the standard reference database
-MetaPhlAn 3 (version 3.0.7) | (April 2021) |   | conda package
+MetaPhlAn 3 (version 3.0.7) | 15 GB (January 2019) |   | conda package
 MetaPhlAn 4 (version 4.0.6) | 22.3 GB (December 2022) |   | conda package
 
