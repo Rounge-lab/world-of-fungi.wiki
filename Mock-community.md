@@ -1,9 +1,8 @@
+
+***
 This mock community consists of 50 fungal genomes (1.3 GB). The FASTA (.fna) files for the genomes were downloaded from [NCBI](https://www.ncbi.nlm.nih.gov/genome/ ) on 07th February 2023.
 
-The mock community consists of the following genomes with their corresponding RefSeq ID and basepair lengths:
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-70ad67fa-7fff-81f0-4656-c91eae998f72"><div dir="ltr" style="margin-left:0pt;" align="left">
+
 Species | RefSeq ID | Genome length, Mbp
 -- | -- | --
 Acaromyces ingoldii | GCF_003144295.1 | 19.33
