@@ -25,8 +25,8 @@ Finally we built the database with the command
 No custom k-mer length (k) or minimizer length (l) were specified. The default values of k and l are 35 and 31, respectively. 
 
 
-## Curating Custom50
-A custom database, Custom50, was also curated to act as a positive control. This database contained all of the fifty genomes from the mock community. The database was curated in a similar manner as described above.
+## Curating Custom
+A custom database, Custom, was also curated to act as a positive control. This database contained all of the fifty genomes from the mock community. The database was curated in a similar manner as described above.
 
 ## Mapping the raw reads
 The raw reads from the simulated datasets were mapped to the curated databases using the command
