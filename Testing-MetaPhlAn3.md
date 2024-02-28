@@ -6,4 +6,4 @@ MetaPhlAn3 (version 3.0.7) was loaded into the environment
 
 To map the raw reads (paired-end) of the simulated datasets, the following command was used
 
-`$ metaphlan -input_type fastq ~/inputfile1.fq, ~/inputfile2.fq -o filename1.txt`
+`$ metaphlan -input_type fastq ~/inputfile1.fq,~/inputfile2.fq -o filename1.txt`
