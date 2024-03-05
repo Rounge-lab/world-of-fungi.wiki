@@ -10,25 +10,24 @@ PlusPF was downloaded from https://benlangmead.github.io/aws-indexes/k2 and the 
 
 
 ## Curating KrakenFungi
-We first downloaded the taxonomy
 
-`$ kraken2-build --download-taxonomy --db KrakenFungi`
+KrakenFungi was built in February 2023 using the following commands:
 
-Then the RefSeq fungi library was downloaded 
+`kraken2-build --download-taxonomy --db $DBNAME`
 
-`$ kraken2-build --download-library fungi --db KrakenFungi`
+`kraken2-build --download-library fungi --db $DBNAME`
 
-Finally we built the database with the command
+The library fungi contains RefSeq complete fungal genomes/proteins as mentioned in https://github.com/DerrickWood/kraken2/blob/master/docs/MANUAL.markdown.
 
-`$ kraken2-build --build --db KrakenFungi --threads 24`
+`kraken2-build --build --db $DBNAME --threads 24`
 
 No custom k-mer length (k) or minimizer length (l) were specified. The default values of k and l are 35 and 31, respectively. 
 
 
 ## Curating Custom
-A custom database, Custom, was also curated to act as a positive control. This database contained all of the fifty genomes from the mock community. The database was curated in a similar manner as described above.
+A custom database was also curated to act as a positive control. This database contained all of the fifty genomes from the mock community. The database was curated in a similar manner as described above.
 
 ## Mapping the raw reads
 The raw reads from the simulated datasets were mapped to the curated databases using the command
 
-$ kraken2 --db $databasename --threads 16 --unclassified-out filename#.fq --classified-out filename#.fq --output filename.txt --report filename.txt --paired --use-names ~/filename1.fq ~/filename2.fq
+`$ kraken2 --db $databasename --threads 16 --unclassified-out filename#.fq --classified-out filename#.fq --output filename.txt --report filename.txt --paired --use-names ~/filename1.fq ~/filename2.fq`
