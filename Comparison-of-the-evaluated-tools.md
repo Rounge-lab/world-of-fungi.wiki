@@ -9,5 +9,5 @@ FunOMIC |  July 2022 | 2 | <li>FunOMIC-T: (January 2022)</li><li>FunOMIC-P: (Jan
 HumanMycobiomeScan | June 2019 | 6 | 26.3 GB (January 2023) | bowtie2 (Tested with version 2.4.2) Samtools (Tested with version 1.11) R (Tested with version 4.0.3) BLAST+ (Tested with 2.11.0) |  
 Kraken 2 | November 2019 | 1597 | <li>PlusPF: 74 GB (October 2023)</li><li>KrakenFungi: 3.96 GB (February 2024)</li><li>Custom50: (February 2024) | h | conda | 
 MetaPhlAn 3 (version 3.0.7) | May 2021 | 463 | 15 GB (January 2019) |   | conda | 
-MetaPhlAn 4 (version 4.0.6) | | 58 | 22.3 GB (December 2022) |   | conda |
+MetaPhlAn 4 (version 4.0.6) | February 2023 | 58 | 22.3 GB (December 2022) |   | conda |
 
