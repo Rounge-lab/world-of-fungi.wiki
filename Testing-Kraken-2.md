@@ -17,8 +17,6 @@ KrakenFungi was built in February 2023 using the following commands:
 
 `kraken2-build --download-library fungi --db $DBNAME`
 
-The library fungi contains RefSeq complete fungal genomes/proteins as mentioned in https://github.com/DerrickWood/kraken2/blob/master/docs/MANUAL.markdown.
-
 `kraken2-build --build --db $DBNAME --threads 24`
 
 No custom k-mer length (k) or minimizer length (l) were specified. The default values of k and l are 35 and 31, respectively. 
