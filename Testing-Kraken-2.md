@@ -21,6 +21,7 @@ KrakenFungi was built in February 2023 using the following commands:
 
 No custom k-mer length (k) or minimizer length (l) were specified. The default values of k and l are 35 and 31, respectively. 
 
+The library fungi contains RefSeq complete fungal genomes/proteins as mentioned in https://github.com/DerrickWood/kraken2/blob/master/docs/MANUAL.markdown.
 
 ## Curating Custom
 A custom database was also curated to act as a positive control. This database contained all of the fifty genomes from the mock community. The database was curated in a similar manner as described above.
